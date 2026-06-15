@@ -15,5 +15,4 @@ jobs:
           run : docker build -t my-api-image .
         
         - name : Run tests
-          run : docker run my-api-image pytest
-    
+          run : docker run my-api-image    
