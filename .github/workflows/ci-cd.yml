@@ -11,8 +11,9 @@ jobs:
         - name: Checkout code
           uses: actions/checkout@v4
 
-        - name: Build and test image
-          run : |
-                docker build -t my-api-image .
-                docker run my-api-image pytest          
+        - name: Build image
+          run : docker build -t my-api-image .
+        
+        - name : Run tests
+          run : docker run my-api-image pytest
     
